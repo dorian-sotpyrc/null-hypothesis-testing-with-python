@@ -208,30 +208,10 @@ Includes:
 
 ---
 
-## 🏷️ Suggested GitHub Topics (paste into repo settings)
-
-```
-python
-statistics
-hypothesis-testing
-scipy
-pandas
-data-science
-tutorial
-iris-dataset
-t-test
-machine-learning
-education
-```
-
-These help SEO and improve discoverability.
-
----
-
 ## 📄 License
 
 MIT License
-(You may replace with your own.)
+
 
 ---
 
